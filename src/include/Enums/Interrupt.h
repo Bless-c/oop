@@ -1,0 +1,5 @@
+#pragma once
+
+enum class Interrupt{
+  OK, FAIL, INPUT, OUTPUT, QUESTION, PRINT, MENU, DEFEAT, VICTORY, LEVEL_COMPLETE
+};
